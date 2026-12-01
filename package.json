@@ -1,0 +1,25 @@
+{
+  "name": "nodejs-souq-api",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start:dev": "nodemon server.js",
+    "start:prod": "cross-env NODE_ENV=production node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-validator": "^7.3.2",
+    "mongoose": "^9.12.3",
+    "morgan": "^1.12.1",
+    "slugify": "^1.6.9"
+  },
+  "devDependencies": {
+    "cross-env": "^10.1.0"
+  }
+}
